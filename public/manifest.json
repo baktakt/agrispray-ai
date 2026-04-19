@@ -1,0 +1,9 @@
+{
+  "name": "AgriSpray AI",
+  "short_name": "AgriSpray",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f0d",
+  "theme_color": "#22c55e",
+  "description": "Pesticide compliance in 30 seconds"
+}
